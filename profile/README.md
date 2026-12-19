@@ -4,7 +4,7 @@
 
 Structured Markdown + YAML for features, requirements, acceptance criteria, plans, and tasks — designed so AI agents can read a spec and execute against it without losing information to ambiguity. Specs are plain files in `spec/`. Lint runs in CI and in pre-commit hooks. Status transitions are CLI-driven.
 
-- 🌐 **Website:** https://specscore.md
+- 🌐 **Website:** https://specscore.org
 - 🎼 **Studio:** https://specscore.studio
 - 📦 **Main repo:** [**specscore**](https://github.com/specscore/specscore) — the format, specified using itself
 
@@ -17,11 +17,11 @@ Structured Markdown + YAML for features, requirements, acceptance criteria, plan
 The open Markdown + YAML format for software specifications. Portable by construction: adopt with any AI-coding tool, or none. Your specs come with you.
 
 - 📐 [**specscore**](https://github.com/specscore/specscore) — the format itself, specified using SpecsCore
-- 🌐 [specscore.md](https://specscore.md) — read the specification online
-- 📖 [Ecosystem overview](https://specscore.md/ecosystem)
+- 🌐 [specscore.org](https://specscore.org) — read the specification online
+- 📖 [Ecosystem overview](https://specscore.org/ecosystem)
 
 ```bash
-curl -fsSL https://specscore.md/install/get-cli | sh
+curl -fsSL https://specscore.org/install/get-cli | sh
 
 specscore spec lint              # validate the current spec tree
 specscore feature list           # list features
@@ -72,7 +72,7 @@ Using SpecsCore in your project? Open a PR.
 
 | | |
 |---|---|
-| 📐 Format | [specscore.md](https://specscore.md) · [feature spec](https://specscore.md/feature-specification) · [plan spec](https://specscore.md/plan-specification) |
+| 📐 Format | [specscore.org](https://specscore.org) · [feature spec](https://specscore.org/feature-specification) · [plan spec](https://specscore.org/plan-specification) |
 | 🛠 Tools | [CLI](https://github.com/specscore/specscore-cli) · [SpecStudio Skill](https://github.com/specscore/specstudio-skills) · [Rehearse](https://github.com/specscore/rehearse) |
 | 🎼 Hosted | [specscore.studio](https://specscore.studio) |
-| 📦 Install | `curl -fsSL https://specscore.md/install/get-cli \| sh` |
+| 📦 Install | `curl -fsSL https://specscore.org/install/get-cli \| sh` |
